@@ -1,7 +1,7 @@
 # MMDLib integration
 
 SteamAdvantage is a consumer and showcase of MMDLib's public APIs. Its twelve machines are
-MMDLib XML machine definitions (MMDLib 2.0.3 or later); its other blocks and items are MMDLib
+MMDLib XML machine definitions (MMDLib 2.1.1 or later, with Power Advantage 3.2.2 or later); its other blocks and items are MMDLib
 standalone plans. It declares no synthetic material.
 
 ## Machines
